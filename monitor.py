@@ -1,0 +1,105 @@
+"""Raccolta dei tempi di percorrenza in tempo reale da TomTom.
+
+corridoi.csv  -> i punti di ogni corridoio, in ordine di percorso
+finestre.csv  -> quando misurare ogni corridoio (ora italiana)
+Ogni esecuzione misura i corridoi che sono nella loro finestra e aggiunge
+una riga per pezzo a data/AAAA-MM.csv.
+TUTTI=1 misura tutti i corridoi a prescindere dall'ora (per le prove).
+PROVA=1 non chiama TomTom: mostra solo cosa misurerebbe (con ORA_PROVA si simula un orario).
+"""
+import csv, json, os, sys, time, urllib.request
+from collections import OrderedDict
+from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
+
+GIORNI = ["lun", "mar", "mer", "gio", "ven", "sab", "dom"]
+MARGINE_MIN = 7  # tolleranza per i ritardi delle sveglie di GitHub
+
+def leggi_csv(nome):
+    with open(nome, newline="", encoding="utf-8") as f:
+        return [r for r in csv.DictReader(f) if r[next(iter(r))].strip() and not r[next(iter(r))].startswith("#")]
+
+def giorni_validi(spec):
+    spec = spec.strip().lower()
+    if "-" in spec:
+        a, b = spec.split("-"); return GIORNI[GIORNI.index(a):GIORNI.index(b) + 1]
+    return [g.strip() for g in spec.split(",")]
+
+def minuti(hhmm):
+    h, m = map(int, hhmm.split(":")); return h * 60 + m
+
+adesso = datetime.now(timezone.utc).astimezone(ZoneInfo("Europe/Rome"))
+if os.environ.get("ORA_PROVA"):  # es. "2026-11-25 07:00", solo per le prove
+    adesso = datetime.strptime(os.environ["ORA_PROVA"], "%Y-%m-%d %H:%M").replace(tzinfo=ZoneInfo("Europe/Rome"))
+oggi = GIORNI[adesso.weekday()]
+ora = adesso.hour * 60 + adesso.minute
+tutti = os.environ.get("TUTTI") == "1"
+prova = os.environ.get("PROVA") == "1"
+
+corr = OrderedDict()
+for r in leggi_csv("corridoi.csv"):
+    corr.setdefault(r["corridoio"].strip(), []).append((r["punto"].strip(), float(r["lat"]), float(r["lon"])))
+
+da_misurare = []
+for r in leggi_csv("finestre.csv"):
+    nome = r["corridoio"].strip()
+    if nome not in corr:
+        print(f"ATTENZIONE: '{nome}' è in finestre.csv ma non in corridoi.csv"); continue
+    if oggi in giorni_validi(r["giorni"]) and minuti(r["inizio"]) - MARGINE_MIN <= ora <= minuti(r["fine"]) + MARGINE_MIN:
+        if nome not in da_misurare: da_misurare.append(nome)
+if tutti:
+    da_misurare = list(corr)
+
+# niente doppioni: se una sveglia in ritardo ha già misurato il corridoio da poco, il turno dopo lo salta
+ANTIDOPPIONE_MIN = 11
+fdati = f"data/{adesso:%Y-%m}.csv"
+if os.path.exists(fdati) and not tutti:
+    ultimo = {}
+    with open(fdati, newline="", encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            if r["data"] == f"{adesso:%Y-%m-%d}":
+                ultimo[r["corridoio"]] = max(ultimo.get(r["corridoio"], 0), minuti(r["ora_misura"][:5]))
+    saltati = [n for n in da_misurare if n in ultimo and 0 <= ora - ultimo[n] < ANTIDOPPIONE_MIN]
+    for n in saltati: print(f"{n}: già misurato alle {ultimo[n]//60:02d}:{ultimo[n]%60:02d}, salto")
+    da_misurare = [n for n in da_misurare if n not in saltati]
+
+print(f"{adesso:%Y-%m-%d %H:%M} ({oggi}) - corridoi da misurare: {da_misurare or 'nessuno'}")
+if not da_misurare or prova:
+    sys.exit(0)
+
+KEY = os.environ.get("TOMTOM_KEY")
+if not KEY:
+    sys.exit("Manca il secret TOMTOM_KEY")
+
+os.makedirs("data", exist_ok=True)
+out = f"data/{adesso:%Y-%m}.csv"
+nuovo = not os.path.exists(out)
+righe = []
+for nome in da_misurare:
+    pts = corr[nome]
+    loc = ":".join(f"{a:.7f},{b:.7f}" for _, a, b in pts)
+    url = (f"https://api.tomtom.com/routing/1/calculateRoute/{loc}/json?key={KEY}"
+           "&traffic=true&travelMode=car&routeType=fastest&computeTravelTimeFor=all")
+    dati = None
+    for tentativo in range(3):
+        try:
+            dati = json.load(urllib.request.urlopen(url, timeout=30)); break
+        except Exception as e:
+            print(f"{nome}: tentativo {tentativo + 1} fallito: {e}"); time.sleep(5)
+    if not dati:
+        continue
+    for i, leg in enumerate(dati["routes"][0]["legs"]):
+        s = leg["summary"]
+        righe.append([f"{adesso:%Y-%m-%d}", oggi, f"{adesso:%H:%M:%S}", nome, i + 1,
+                      f"{pts[i][0]} → {pts[i + 1][0]}", s["lengthInMeters"], s["travelTimeInSeconds"],
+                      s.get("historicTrafficTravelTimeInSeconds", ""), s.get("noTrafficTravelTimeInSeconds", ""),
+                      s.get("trafficDelayInSeconds", ""), s["departureTime"][11:19]])
+    time.sleep(0.5)
+
+with open(out, "a", newline="", encoding="utf-8") as f:
+    w = csv.writer(f)
+    if nuovo:
+        w.writerow(["data", "giorno", "ora_misura", "corridoio", "n_pezzo", "pezzo", "metri",
+                    "reale_s", "storico_s", "libero_s", "ritardo_incidenti_s", "ora_inizio_pezzo"])
+    w.writerows(righe)
+print(f"{len(righe)} righe aggiunte a {out}")

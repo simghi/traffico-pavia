@@ -1,0 +1,114 @@
+corridoio,punto,lat,lon
+1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),Autostazione,45.18960650481935,9.147061903127343
+1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),Piazzale Stazione,45.18850692681808,9.14583017504039
+1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),Via Guidi,45.187701140930045,9.145056118366021
+1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),Manzoni (andata),45.18761718795656,9.142984876448107
+1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),Retro stazione,45.1893812644126,9.144871499440523
+1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),Flarer nord,45.1947115406498,9.142531698842099
+1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),Abbiategrasso,45.200276549502284,9.136113885492165
+1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),Via Tibaldi [raccordo],45.19910714886052,9.130087996762363
+1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),Biforcazione A53,45.19437135620195,9.128256323787008
+1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),Via Riviera,45.18790058954796,9.140794589354895
+1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),Manzoni (ritorno),45.187616221149504,9.142921983120349
+1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),Via Guidi,45.187701140930045,9.145056118366021
+1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),Piazzale Stazione,45.18850692681808,9.14583017504039
+1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),Autostazione,45.18960650481935,9.147061903127343
+2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),Autostazione,45.18960650481935,9.147061903127343
+2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),Piazzale Stazione,45.18850692681808,9.14583017504039
+2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),Via Guidi,45.187701140930045,9.145056118366021
+2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),Manzoni (andata),45.18761718795656,9.142984876448107
+2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),Via Riviera,45.18790058954796,9.140794589354895
+2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),Biforcazione A53,45.19437135620195,9.128256323787008
+2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),Via Tibaldi [raccordo],45.19910714886052,9.130087996762363
+2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),Abbiategrasso,45.200276549502284,9.136113885492165
+2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),Flarer sud,45.19403365999046,9.14305850694958
+2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),Retro stazione,45.1893812644126,9.144871499440523
+2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),Manzoni (ritorno),45.187616221149504,9.142921983120349
+2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),Via Guidi,45.187701140930045,9.145056118366021
+2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),Piazzale Stazione,45.18850692681808,9.14583017504039
+2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),Autostazione,45.18960650481935,9.147061903127343
+3 Anello Golgi-Taramelli-Abbiategrasso,Autostazione,45.18960650481935,9.147061903127343
+3 Anello Golgi-Taramelli-Abbiategrasso,Rondò Longobardi sud,45.19330405594895,9.151289767447858
+3 Anello Golgi-Taramelli-Abbiategrasso,Golgi,45.19577034001683,9.148788757441396
+3 Anello Golgi-Taramelli-Abbiategrasso,Golgi biforcazione,45.19563166631545,9.146146223159219
+3 Anello Golgi-Taramelli-Abbiategrasso,Taramelli (andata),45.19970261417833,9.142611270267581
+3 Anello Golgi-Taramelli-Abbiategrasso,Via Ferrata (andata),45.20179136180313,9.139753419443197
+3 Anello Golgi-Taramelli-Abbiategrasso,A54 verso sud,45.20080060185336,9.140225041221804
+3 Anello Golgi-Taramelli-Abbiategrasso,Abbiategrasso,45.200276549502284,9.136113885492165
+3 Anello Golgi-Taramelli-Abbiategrasso,Rotatoria [raccordo],45.202344239013506,9.1329497058755
+3 Anello Golgi-Taramelli-Abbiategrasso,Abbiategrasso,45.200276549502284,9.136113885492165
+3 Anello Golgi-Taramelli-Abbiategrasso,A54 verso nord,45.200596088472714,9.140137715205254
+3 Anello Golgi-Taramelli-Abbiategrasso,Uscita A54,45.20049984419431,9.141725960304875
+3 Anello Golgi-Taramelli-Abbiategrasso,Taramelli (ritorno),45.19945296556124,9.142595707807839
+3 Anello Golgi-Taramelli-Abbiategrasso,Golgi biforcazione,45.19563166631545,9.146146223159219
+3 Anello Golgi-Taramelli-Abbiategrasso,Golgi spostato,45.195453311170716,9.14887309736351
+3 Anello Golgi-Taramelli-Abbiategrasso,Rondò Longobardi sud,45.19330405594895,9.151289767447858
+3 Anello Golgi-Taramelli-Abbiategrasso,Autostazione,45.18960650481935,9.147061903127343
+4 Anello Golgi-Taramelli-A54-Cassinino,Autostazione,45.18960650481935,9.147061903127343
+4 Anello Golgi-Taramelli-A54-Cassinino,Rondò Longobardi sud,45.19330405594895,9.151289767447858
+4 Anello Golgi-Taramelli-A54-Cassinino,Golgi,45.19577034001683,9.148788757441396
+4 Anello Golgi-Taramelli-A54-Cassinino,Golgi biforcazione,45.19563166631545,9.146146223159219
+4 Anello Golgi-Taramelli-A54-Cassinino,Taramelli (andata),45.19970261417833,9.142611270267581
+4 Anello Golgi-Taramelli-A54-Cassinino,Ingresso A54,45.20128832128352,9.141653406542043
+4 Anello Golgi-Taramelli-A54-Cassinino,Fine A54,45.21496796903019,9.1449427830174
+4 Anello Golgi-Taramelli-A54-Cassinino,Cassinino SS35,45.225097797961375,9.140897985255597
+4 Anello Golgi-Taramelli-A54-Cassinino,Dentro Cassinino [raccordo],45.22462873668144,9.140052184543842
+4 Anello Golgi-Taramelli-A54-Cassinino,Cassinino SS35,45.225097797961375,9.140897985255597
+4 Anello Golgi-Taramelli-A54-Cassinino,Prima incrocio A54,45.21496796903019,9.1449427830174
+4 Anello Golgi-Taramelli-A54-Cassinino,Via Ferrata (ritorno),45.20181276936072,9.139820819122006
+4 Anello Golgi-Taramelli-A54-Cassinino,Taramelli (ritorno),45.19945296556124,9.142595707807839
+4 Anello Golgi-Taramelli-A54-Cassinino,Golgi biforcazione,45.19563166631545,9.146146223159219
+4 Anello Golgi-Taramelli-A54-Cassinino,Golgi spostato,45.195453311170716,9.14887309736351
+4 Anello Golgi-Taramelli-A54-Cassinino,Rondò Longobardi sud,45.19330405594895,9.151289767447858
+4 Anello Golgi-Taramelli-A54-Cassinino,Autostazione,45.18960650481935,9.147061903127343
+5 SS35 nord (Autostazione-Brambilla-Certosa),Autostazione,45.18960650481935,9.147061903127343
+5 SS35 nord (Autostazione-Brambilla-Certosa),Rondò Longobardi sud,45.19330405594895,9.151289767447858
+5 SS35 nord (Autostazione-Brambilla-Certosa),Viale Brambilla,45.2006839237376,9.150234867304233
+5 SS35 nord (Autostazione-Brambilla-Certosa),A54,45.21142695076681,9.147890104806844
+5 SS35 nord (Autostazione-Brambilla-Certosa),Fine A54,45.21496796903019,9.1449427830174
+5 SS35 nord (Autostazione-Brambilla-Certosa),Cassinino (nord),45.225097797961375,9.140897985255597
+5 SS35 nord (Autostazione-Brambilla-Certosa),Semaforo Borgarello,45.239664994216156,9.13540616154841
+5 SS35 nord (Autostazione-Brambilla-Certosa),Certosa nord,45.25234836531438,9.130527005729126
+5 SS35 nord (Autostazione-Brambilla-Certosa),Semaforo Certosa,45.253046083698436,9.130215809092244
+5 SS35 nord (Autostazione-Brambilla-Certosa),Fine Certosa,45.2556389795517,9.129146839742715
+6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),Dopo Torriano,45.26162451161953,9.126856567456501
+6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),Inizio Certosa,45.2556389795517,9.129146839742715
+6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),Semaforo Certosa,45.253046083698436,9.130215809092244
+6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),Certosa sud,45.252325168245044,9.130461534921654
+6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),Semaforo Borgarello,45.239664994216156,9.13540616154841
+6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),Cassinino (sud),45.225097797961375,9.140897985255597
+6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),Prima incrocio A54,45.21496796903019,9.1449427830174
+6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),Viale Brambilla,45.2006839237376,9.150234867304233
+6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),Rondò Longobardi sud,45.19330405594895,9.151289767447858
+6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),Autostazione,45.18960650481935,9.147061903127343
+7 Milano nord (Casarile-Binasco-A7-Famagosta),SS35 prima di Casarile,45.30627618393742,9.110070706892772
+7 Milano nord (Casarile-Binasco-A7-Famagosta),Incrocio Casarile,45.31156419080044,9.108092364608403
+7 Milano nord (Casarile-Binasco-A7-Famagosta),Casarile intermedio,45.314575912340146,9.107003828714294
+7 Milano nord (Casarile-Binasco-A7-Famagosta),Casarile nord,45.317957811049936,9.105779774412623
+7 Milano nord (Casarile-Binasco-A7-Famagosta),SS35,45.32122413360231,9.104570121343624
+7 Milano nord (Casarile-Binasco-A7-Famagosta),Uscita Casarile,45.32353041270621,9.103697402607871
+7 Milano nord (Casarile-Binasco-A7-Famagosta),SS35 ulteriore,45.32695763841327,9.102976660652887
+7 Milano nord (Casarile-Binasco-A7-Famagosta),Binasco svolta autostazione,45.33122191484725,9.103756881121592
+7 Milano nord (Casarile-Binasco-A7-Famagosta),A7 fine accelerazione Binasco,45.34151637825743,9.100405520785065
+7 Milano nord (Casarile-Binasco-A7-Famagosta),A7 decelerazione Assago,45.40541892989487,9.147152636972146
+7 Milano nord (Casarile-Binasco-A7-Famagosta),A7 decelerazione Famagosta,45.43002880859577,9.164477493478822
+7 Milano nord (Casarile-Binasco-A7-Famagosta),Famagosta arrivo,45.435290246,9.169461897
+8 Milano sud (Famagosta-A7-Binasco-Casarile),Famagosta partenza,45.435780543,9.168234125
+8 Milano sud (Famagosta-A7-Binasco-Casarile),A7 fine accelerazione Famagosta,45.43046937901233,9.164641819618051
+8 Milano sud (Famagosta-A7-Binasco-Casarile),A7 fine accelerazione Assago,45.40460896117435,9.146303752953665
+8 Milano sud (Famagosta-A7-Binasco-Casarile),A7 1 km prima di Binasco,45.347416334878055,9.105345662030055
+8 Milano sud (Famagosta-A7-Binasco-Casarile),Binasco svolta autostazione,45.33122191484725,9.103756881121592
+8 Milano sud (Famagosta-A7-Binasco-Casarile),SS35 ulteriore,45.32695763841327,9.102976660652887
+8 Milano sud (Famagosta-A7-Binasco-Casarile),Ingresso Casarile,45.32353041270621,9.103697402607871
+8 Milano sud (Famagosta-A7-Binasco-Casarile),SS35,45.32122413360231,9.104570121343624
+8 Milano sud (Famagosta-A7-Binasco-Casarile),Casarile sud,45.31748722388779,9.105864824067648
+8 Milano sud (Famagosta-A7-Binasco-Casarile),Incrocio Casarile,45.31156419080044,9.108092364608403
+8 Milano sud (Famagosta-A7-Binasco-Casarile),SS35 dopo Casarile,45.30627618393742,9.110070706892772
+9 Assago (uscita A7-Forum-ingresso A7),A7 decelerazione Assago,45.40541892989487,9.147152636972146
+9 Assago (uscita A7-Forum-ingresso A7),Prima del vialone,45.40582240698186,9.149273664217057
+9 Assago (uscita A7-Forum-ingresso A7),Vialone dopo rotonda,45.403446423425095,9.148073719895118
+9 Assago (uscita A7-Forum-ingresso A7),Forum (strada),45.400491162267855,9.146343914005643
+9 Assago (uscita A7-Forum-ingresso A7),Forum lato opposto,45.400929168167984,9.146840314212627
+9 Assago (uscita A7-Forum-ingresso A7),Ponte,45.40273732758967,9.144871017734493
+9 Assago (uscita A7-Forum-ingresso A7),Prima di entrare in A7,45.40600353139089,9.14506807409765
+9 Assago (uscita A7-Forum-ingresso A7),A7 fine accelerazione Assago,45.40460896117435,9.146303752953665
