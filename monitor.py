@@ -103,3 +103,11 @@ with open(out, "a", newline="", encoding="utf-8") as f:
                     "reale_s", "storico_s", "libero_s", "ritardo_incidenti_s", "ora_inizio_pezzo"])
     w.writerows(righe)
 print(f"{len(righe)} righe aggiunte a {out}")
+
+# allarme: se c'era da misurare ma TomTom non ha risposto per nessun corridoio, il giro finisce in errore
+# (GitHub manda la mail); se ne manca solo qualcuno, lo segnala nel log e i dati raccolti si salvano
+mancanti = [n for n in da_misurare if not any(r[3] == n for r in righe)]
+if mancanti:
+    print(f"ATTENZIONE: nessuna risposta per {mancanti}")
+if not righe:
+    sys.exit("ERRORE: nessuna misura riuscita in questo giro")
