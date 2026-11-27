@@ -1,0 +1,49 @@
+name: Raccolta traffico TomTom
+
+# Gira ogni 10 minuti, ai minuti :02 :12 :22 :32 :42 :52 (fuori dai quarti d'ora, che GitHub ritarda o salta).
+# Orari UTC: le fasce coprono 6:15–9:45 e 15:45–19:30 italiane sia con l'ora solare sia con la legale.
+# È monitor.py a decidere, in ora italiana, quali corridoi misurare (vedi finestre.csv); i doppioni li salta da solo.
+on:
+  schedule:
+    - cron: "12,22,32,42,52 4 * * 1-5"
+    - cron: "2,12,22,32,42,52 5-8 * * 1-5"
+    - cron: "42,52 13 * * 1-5"
+    - cron: "2,12,22,32,42,52 14-17 * * 1-5"
+    - cron: "2,12,22,32 18 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      tutti:
+        description: "Misura tutti i corridoi adesso (prova)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: raccolta
+  cancel-in-progress: false
+
+jobs:
+  raccolta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Interroga TomTom
+        env:
+          TOMTOM_KEY: ${{ secrets.TOMTOM_KEY }}
+          TUTTI: ${{ github.event_name == 'workflow_dispatch' && inputs.tutti && '1' || '0' }}
+        run: python monitor.py
+      - name: Salva i dati
+        run: |
+          git config user.name "raccolta-traffico"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A data 2>/dev/null || true
+          if git diff --cached --quiet; then echo "Nessun dato nuovo"; exit 0; fi
+          git commit -m "Dati $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase
+          git push
