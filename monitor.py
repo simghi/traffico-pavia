@@ -50,8 +50,10 @@ for r in leggi_csv("finestre.csv"):
 if tutti:
     da_misurare = list(corr)
 
-# niente doppioni: se una sveglia in ritardo ha già misurato il corridoio da poco, il turno dopo lo salta
-ANTIDOPPIONE_MIN = 11
+# niente doppioni: se un'altra sveglia ha già misurato il corridoio da poco, questa lo salta.
+# Di norma 11 minuti (in pratica una misura ogni 20); tra le 7:20 e le 7:45 solo 8, così si misura ogni 10
+# (7:22, 7:32, 7:42) e il picco delle 7:30 non si perde.
+ANTIDOPPIONE_MIN = 8 if 7 * 60 + 20 <= ora <= 7 * 60 + 45 else 11
 fdati = f"data/{adesso:%Y-%m}.csv"
 if os.path.exists(fdati) and not tutti:
     ultimo = {}
