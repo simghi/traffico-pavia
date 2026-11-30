@@ -757,3 +757,45 @@ data,giorno,ora_misura,corridoio,n_pezzo,pezzo,metri,reale_s,storico_s,libero_s,
 2026-11-30,lun,08:02:24,7 Milano nord (Casarile-Binasco-A7-Famagosta),9,A7 fine accelerazione Binasco → A7 decelerazione Assago,8043,337,371,283,0,08:12:57
 2026-11-30,lun,08:02:24,7 Milano nord (Casarile-Binasco-A7-Famagosta),10,A7 decelerazione Assago → A7 decelerazione Famagosta,3071,111,108,103,0,08:18:34
 2026-11-30,lun,08:02:24,7 Milano nord (Casarile-Binasco-A7-Famagosta),11,A7 decelerazione Famagosta → Famagosta arrivo,794,81,76,55,0,08:20:25
+2026-11-30,lun,08:12:24,1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),1,Autostazione → Piazzale Stazione,156,43,41,18,0,08:12:25
+2026-11-30,lun,08:12:24,1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),2,Piazzale Stazione → Via Guidi,133,49,46,26,0,08:13:08
+2026-11-30,lun,08:12:24,1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),3,Via Guidi → Manzoni (andata),220,45,41,26,0,08:13:57
+2026-11-30,lun,08:12:24,1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),4,Manzoni (andata) → Retro stazione,404,70,69,41,0,08:14:42
+2026-11-30,lun,08:12:24,1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),5,Retro stazione → Flarer nord,732,153,145,86,0,08:15:52
+2026-11-30,lun,08:12:24,1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),6,Flarer nord → Abbiategrasso,854,88,86,70,0,08:18:25
+2026-11-30,lun,08:12:24,1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),7,Abbiategrasso → Via Tibaldi [raccordo],805,84,81,67,0,08:19:53
+2026-11-30,lun,08:12:24,1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),8,Via Tibaldi [raccordo] → Biforcazione A53,666,109,107,70,0,08:21:17
+2026-11-30,lun,08:12:24,1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),9,Biforcazione A53 → Via Riviera,1334,154,146,104,0,08:23:06
+2026-11-30,lun,08:12:24,1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),10,Via Riviera → Manzoni (ritorno),172,31,27,14,0,08:25:40
+2026-11-30,lun,08:12:24,1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),11,Manzoni (ritorno) → Via Guidi,226,56,51,30,0,08:26:11
+2026-11-30,lun,08:12:24,1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),12,Via Guidi → Piazzale Stazione,134,52,48,22,0,08:27:07
+2026-11-30,lun,08:12:24,1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),13,Piazzale Stazione → Autostazione,156,44,41,20,0,08:27:59
+2026-11-30,lun,08:12:24,2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),1,Autostazione → Piazzale Stazione,156,43,41,18,0,08:12:26
+2026-11-30,lun,08:12:24,2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),2,Piazzale Stazione → Via Guidi,133,49,46,26,0,08:13:09
+2026-11-30,lun,08:12:24,2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),3,Via Guidi → Manzoni (andata),220,45,41,26,0,08:13:58
+2026-11-30,lun,08:12:24,2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),4,Manzoni (andata) → Via Riviera,179,22,21,15,0,08:14:43
+2026-11-30,lun,08:12:24,2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),5,Via Riviera → Biforcazione A53,1335,134,130,102,0,08:15:05
+2026-11-30,lun,08:12:24,2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),6,Biforcazione A53 → Via Tibaldi [raccordo],644,60,60,54,0,08:17:19
+2026-11-30,lun,08:12:24,2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),7,Via Tibaldi [raccordo] → Abbiategrasso,759,89,86,71,0,08:18:19
+2026-11-30,lun,08:12:24,2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),8,Abbiategrasso → Flarer sud,1182,249,240,199,0,08:19:48
+2026-11-30,lun,08:12:24,2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),9,Flarer sud → Retro stazione,645,85,82,64,0,08:23:57
+2026-11-30,lun,08:12:24,2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),10,Retro stazione → Manzoni (ritorno),406,95,87,56,0,08:25:22
+2026-11-30,lun,08:12:24,2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),11,Manzoni (ritorno) → Via Guidi,226,56,51,30,0,08:26:57
+2026-11-30,lun,08:12:24,2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),12,Via Guidi → Piazzale Stazione,134,52,48,22,0,08:27:53
+2026-11-30,lun,08:12:24,2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),13,Piazzale Stazione → Autostazione,156,44,41,20,0,08:28:45
+2026-11-30,lun,08:12:24,3 Anello Golgi-Taramelli-Abbiategrasso,1,Autostazione → Rondò Longobardi sud,700,129,117,70,0,08:12:26
+2026-11-30,lun,08:12:24,3 Anello Golgi-Taramelli-Abbiategrasso,2,Rondò Longobardi sud → Golgi,401,84,79,36,0,08:14:35
+2026-11-30,lun,08:12:24,3 Anello Golgi-Taramelli-Abbiategrasso,3,Golgi → Golgi biforcazione,211,36,32,18,0,08:15:59
+2026-11-30,lun,08:12:24,3 Anello Golgi-Taramelli-Abbiategrasso,4,Golgi biforcazione → Taramelli (andata),566,80,74,48,0,08:16:35
+2026-11-30,lun,08:12:24,3 Anello Golgi-Taramelli-Abbiategrasso,5,Taramelli (andata) → Via Ferrata (andata),371,64,60,35,0,08:17:55
+2026-11-30,lun,08:12:24,3 Anello Golgi-Taramelli-Abbiategrasso,6,Via Ferrata (andata) → A54 verso sud,239,27,26,21,0,08:18:59
+2026-11-30,lun,08:12:24,3 Anello Golgi-Taramelli-Abbiategrasso,7,A54 verso sud → Abbiategrasso,458,144,41,34,105,08:19:26
+2026-11-30,lun,08:12:24,3 Anello Golgi-Taramelli-Abbiategrasso,8,Abbiategrasso → Rotatoria [raccordo],357,41,39,28,0,08:21:50
+2026-11-30,lun,08:12:24,3 Anello Golgi-Taramelli-Abbiategrasso,9,Rotatoria [raccordo] → Abbiategrasso,359,45,42,29,0,08:22:31
+2026-11-30,lun,08:12:24,3 Anello Golgi-Taramelli-Abbiategrasso,10,Abbiategrasso → A54 verso nord,513,54,52,42,0,08:23:16
+2026-11-30,lun,08:12:24,3 Anello Golgi-Taramelli-Abbiategrasso,11,A54 verso nord → Uscita A54,236,77,39,19,50,08:24:10
+2026-11-30,lun,08:12:24,3 Anello Golgi-Taramelli-Abbiategrasso,12,Uscita A54 → Taramelli (ritorno),186,33,30,18,0,08:25:27
+2026-11-30,lun,08:12:24,3 Anello Golgi-Taramelli-Abbiategrasso,13,Taramelli (ritorno) → Golgi biforcazione,550,83,77,53,0,08:26:00
+2026-11-30,lun,08:12:24,3 Anello Golgi-Taramelli-Abbiategrasso,14,Golgi biforcazione → Golgi spostato,318,82,80,35,0,08:27:23
+2026-11-30,lun,08:12:24,3 Anello Golgi-Taramelli-Abbiategrasso,15,Golgi spostato → Rondò Longobardi sud,340,59,54,31,0,08:28:45
+2026-11-30,lun,08:12:24,3 Anello Golgi-Taramelli-Abbiategrasso,16,Rondò Longobardi sud → Autostazione,546,87,80,48,0,08:29:44
