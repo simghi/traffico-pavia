@@ -2759,3 +2759,19 @@ data,giorno,ora_misura,corridoio,n_pezzo,pezzo,metri,reale_s,storico_s,libero_s,
 2026-12-02,mer,18:32:22,9 Assago (uscita A7-Forum-ingresso A7),5,Forum lato opposto → Ponte,396,116,59,36,80,18:34:56
 2026-12-02,mer,18:32:22,9 Assago (uscita A7-Forum-ingresso A7),6,Ponte → Prima di entrare in A7,428,38,29,28,9,18:36:52
 2026-12-02,mer,18:32:22,9 Assago (uscita A7-Forum-ingresso A7),7,Prima di entrare in A7 → A7 fine accelerazione Assago,539,37,37,32,0,18:37:30
+2026-12-02,mer,18:42:22,3 Anello Golgi-Taramelli-Abbiategrasso,1,Autostazione → Rondò Longobardi sud,700,236,115,71,129,18:42:23
+2026-12-02,mer,18:42:22,3 Anello Golgi-Taramelli-Abbiategrasso,2,Rondò Longobardi sud → Golgi,401,51,49,36,0,18:46:19
+2026-12-02,mer,18:42:22,3 Anello Golgi-Taramelli-Abbiategrasso,3,Golgi → Golgi biforcazione,211,29,27,18,0,18:47:10
+2026-12-02,mer,18:42:22,3 Anello Golgi-Taramelli-Abbiategrasso,4,Golgi biforcazione → Taramelli (andata),566,74,71,48,0,18:47:39
+2026-12-02,mer,18:42:22,3 Anello Golgi-Taramelli-Abbiategrasso,5,Taramelli (andata) → Via Ferrata (andata),371,54,52,37,0,18:48:53
+2026-12-02,mer,18:42:22,3 Anello Golgi-Taramelli-Abbiategrasso,6,Via Ferrata (andata) → A54 verso sud,239,24,24,21,0,18:49:47
+2026-12-02,mer,18:42:22,3 Anello Golgi-Taramelli-Abbiategrasso,7,A54 verso sud → Abbiategrasso,458,41,40,33,0,18:50:11
+2026-12-02,mer,18:42:22,3 Anello Golgi-Taramelli-Abbiategrasso,8,Abbiategrasso → Rotatoria [raccordo],357,38,37,29,0,18:50:52
+2026-12-02,mer,18:42:22,3 Anello Golgi-Taramelli-Abbiategrasso,9,Rotatoria [raccordo] → Abbiategrasso,359,36,35,29,0,18:51:30
+2026-12-02,mer,18:42:22,3 Anello Golgi-Taramelli-Abbiategrasso,10,Abbiategrasso → A54 verso nord,513,46,45,42,0,18:52:06
+2026-12-02,mer,18:42:22,3 Anello Golgi-Taramelli-Abbiategrasso,11,A54 verso nord → Uscita A54,236,21,21,19,0,18:52:52
+2026-12-02,mer,18:42:22,3 Anello Golgi-Taramelli-Abbiategrasso,12,Uscita A54 → Taramelli (ritorno),186,27,25,18,0,18:53:13
+2026-12-02,mer,18:42:22,3 Anello Golgi-Taramelli-Abbiategrasso,13,Taramelli (ritorno) → Golgi biforcazione,550,84,80,53,0,18:53:40
+2026-12-02,mer,18:42:22,3 Anello Golgi-Taramelli-Abbiategrasso,14,Golgi biforcazione → Golgi spostato,318,66,64,34,0,18:55:04
+2026-12-02,mer,18:42:22,3 Anello Golgi-Taramelli-Abbiategrasso,15,Golgi spostato → Rondò Longobardi sud,340,49,48,31,0,18:56:10
+2026-12-02,mer,18:42:22,3 Anello Golgi-Taramelli-Abbiategrasso,16,Rondò Longobardi sud → Autostazione,546,78,75,48,0,18:56:59
