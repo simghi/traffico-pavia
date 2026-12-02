@@ -6,6 +6,8 @@ Ogni esecuzione misura i corridoi che sono nella loro finestra e aggiunge
 una riga per pezzo a data/AAAA-MM.csv.
 TUTTI=1 misura tutti i corridoi a prescindere dall'ora (per le prove).
 PROVA=1 non chiama TomTom: mostra solo cosa misurerebbe (con ORA_PROVA si simula un orario).
+appoggi.csv   -> (facoltativo) punti di appoggio dentro alcuni pezzi: TomTom resta su quella strada
+                 invece di deviare quando c'è coda. Stesso numero di richieste; se TomTom rifiuta, si misura come prima.
 """
 import csv, json, os, sys, time, urllib.request
 from collections import OrderedDict
@@ -39,6 +41,14 @@ prova = os.environ.get("PROVA") == "1"
 corr = OrderedDict()
 for r in leggi_csv("corridoi.csv"):
     corr.setdefault(r["corridoio"].strip(), []).append((r["punto"].strip(), float(r["lat"]), float(r["lon"])))
+
+# punti di appoggio per pezzo: {corridoio: {n_pezzo: [(lat, lon), ...]}}
+appoggi = {}
+if os.path.exists("appoggi.csv"):
+    for r in sorted(leggi_csv("appoggi.csv"), key=lambda r: (r["corridoio"], int(r["n_pezzo"]), int(r["ordine"]))):
+        appoggi.setdefault(r["corridoio"].strip(), {}).setdefault(int(r["n_pezzo"]), []).append((float(r["lat"]), float(r["lon"])))
+for nome in appoggi:
+    if nome not in corr: print(f"ATTENZIONE: '{nome}' è in appoggi.csv ma non in corridoi.csv")
 
 da_misurare = []
 for r in leggi_csv("finestre.csv"):
@@ -82,10 +92,24 @@ for nome in da_misurare:
     loc = ":".join(f"{a:.7f},{b:.7f}" for _, a, b in pts)
     url = (f"https://api.tomtom.com/routing/1/calculateRoute/{loc}/json?key={KEY}"
            "&traffic=true&travelMode=car&routeType=fastest&computeTravelTimeFor=all")
+    corpo = None
+    if nome in appoggi:  # una voce per pezzo: vuota, oppure inizio + appoggi + fine del pezzo
+        legs = []
+        for i in range(len(pts) - 1):
+            if i + 1 in appoggi[nome]:
+                sp = [pts[i][1:]] + appoggi[nome][i + 1] + [pts[i + 1][1:]]
+                legs.append({"supportingPoints": [{"latitude": a, "longitude": b} for a, b in sp]})
+            else:
+                legs.append({})
+        corpo = json.dumps({"legs": legs}).encode()
     dati = None
     for tentativo in range(3):
         try:
-            dati = json.load(urllib.request.urlopen(url, timeout=30)); break
+            if corpo and tentativo < 2:
+                req = urllib.request.Request(url, data=corpo, headers={"Content-Type": "application/json"})
+            else:  # senza appoggi, o ultimo tentativo dopo un rifiuto: richiesta normale
+                req = url
+            dati = json.load(urllib.request.urlopen(req, timeout=30)); break
         except Exception as e:
             print(f"{nome}: tentativo {tentativo + 1} fallito: {e}"); time.sleep(5)
     if not dati:

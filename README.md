@@ -4,6 +4,7 @@ Monitoraggio dei tempi di percorrenza su alcune arterie tra Pavia e Milano, racc
 ## File
 - `corridoi.csv` – i corridoi: ogni gruppo di righe con lo stesso nome è un corridoio, con i punti **in ordine di percorso**. Ogni coppia di punti consecutivi è un *pezzo*.
 - `finestre.csv` – quando misurare ogni corridoio: giorni (`lun-ven`, `sab`, `lun,mer`…), ora di inizio e di fine **italiane**. Un corridoio può avere più righe.
+- `appoggi.csv` – punti di appoggio dentro alcuni pezzi (corridoio, numero del pezzo, ordine, coordinate): obbligano TomTom a restare sulla strada misurata anche quando c'è coda. Non creano pezzi nuovi.
 - `monitor.py` – il programma. Non va modificato per aggiungere tratti.
 - `.github/workflows/raccolta.yml` – la sveglia: gira ogni 10 minuti nelle fasce di punta; è il programma a scegliere cosa misurare.
 - `data/AAAA-MM.csv` – i dati raccolti, un file al mese.

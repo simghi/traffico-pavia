@@ -1,0 +1,12 @@
+corridoio,n_pezzo,ordine,lat,lon
+2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),8,1,45.19646424520296,9.14104119109616
+5 SS35 nord (Autostazione-Brambilla-Certosa),7,1,45.244529,9.133444
+5 SS35 nord (Autostazione-Brambilla-Certosa),7,2,45.249771,9.131405
+6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),4,1,45.249771,9.131405
+6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),4,2,45.244529,9.133444
+7 Milano nord (Casarile-Binasco-A7-Famagosta),8,1,45.334594258943724,9.105365109889496
+7 Milano nord (Casarile-Binasco-A7-Famagosta),8,2,45.3366762126344,9.102993203762678
+8 Milano sud (Famagosta-A7-Binasco-Casarile),4,1,45.338622981237435,9.10097633181161
+8 Milano sud (Famagosta-A7-Binasco-Casarile),4,2,45.33669955958332,9.102507190065952
+8 Milano sud (Famagosta-A7-Binasco-Casarile),4,3,45.33569456597085,9.1060685540279
+8 Milano sud (Famagosta-A7-Binasco-Casarile),4,4,45.334533,9.105358
