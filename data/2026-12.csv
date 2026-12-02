@@ -2279,3 +2279,10 @@ data,giorno,ora_misura,corridoio,n_pezzo,pezzo,metri,reale_s,storico_s,libero_s,
 2026-12-02,mer,16:32:24,8 Milano sud (Famagosta-A7-Binasco-Casarile),8,SS35 → Casarile sud,428,42,42,28,0,16:46:03
 2026-12-02,mer,16:32:24,8 Milano sud (Famagosta-A7-Binasco-Casarile),9,Casarile sud → Incrocio Casarile,678,51,52,45,0,16:46:45
 2026-12-02,mer,16:32:24,8 Milano sud (Famagosta-A7-Binasco-Casarile),10,Incrocio Casarile → SS35 dopo Casarile,611,32,33,30,0,16:47:36
+2026-12-02,mer,16:42:23,9 Assago (uscita A7-Forum-ingresso A7),1,A7 decelerazione Assago → Prima del vialone,313,21,22,21,0,16:42:24
+2026-12-02,mer,16:42:23,9 Assago (uscita A7-Forum-ingresso A7),2,Prima del vialone → Vialone dopo rotonda,296,26,27,24,0,16:42:45
+2026-12-02,mer,16:42:23,9 Assago (uscita A7-Forum-ingresso A7),3,Vialone dopo rotonda → Forum (strada),372,39,39,34,0,16:43:11
+2026-12-02,mer,16:42:23,9 Assago (uscita A7-Forum-ingresso A7),4,Forum (strada) → Forum lato opposto,228,30,30,23,0,16:43:50
+2026-12-02,mer,16:42:23,9 Assago (uscita A7-Forum-ingresso A7),5,Forum lato opposto → Ponte,396,44,45,36,0,16:44:20
+2026-12-02,mer,16:42:23,9 Assago (uscita A7-Forum-ingresso A7),6,Ponte → Prima di entrare in A7,428,28,28,28,0,16:45:04
+2026-12-02,mer,16:42:23,9 Assago (uscita A7-Forum-ingresso A7),7,Prima di entrare in A7 → A7 fine accelerazione Assago,539,34,34,32,0,16:45:32
