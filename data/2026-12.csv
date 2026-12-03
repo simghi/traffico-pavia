@@ -3601,3 +3601,30 @@ data,giorno,ora_misura,corridoio,n_pezzo,pezzo,metri,reale_s,storico_s,libero_s,
 2026-12-03,gio,09:22:31,9 Assago (uscita A7-Forum-ingresso A7),5,Forum lato opposto → Ponte,396,43,42,36,0,09:24:36
 2026-12-03,gio,09:22:31,9 Assago (uscita A7-Forum-ingresso A7),6,Ponte → Prima di entrare in A7,428,28,28,28,0,09:25:19
 2026-12-03,gio,09:22:31,9 Assago (uscita A7-Forum-ingresso A7),7,Prima di entrare in A7 → A7 fine accelerazione Assago,539,33,33,32,0,09:25:47
+2026-12-03,gio,09:42:26,4 Anello Golgi-Taramelli-A54-Cassinino,1,Autostazione → Rondò Longobardi sud,700,113,114,70,0,09:42:26
+2026-12-03,gio,09:42:26,4 Anello Golgi-Taramelli-A54-Cassinino,2,Rondò Longobardi sud → Golgi,401,54,54,36,0,09:44:19
+2026-12-03,gio,09:42:26,4 Anello Golgi-Taramelli-A54-Cassinino,3,Golgi → Golgi biforcazione,211,35,36,18,0,09:45:13
+2026-12-03,gio,09:42:26,4 Anello Golgi-Taramelli-A54-Cassinino,4,Golgi biforcazione → Taramelli (andata),566,73,73,48,0,09:45:48
+2026-12-03,gio,09:42:26,4 Anello Golgi-Taramelli-A54-Cassinino,5,Taramelli (andata) → Ingresso A54,253,45,46,32,0,09:47:01
+2026-12-03,gio,09:42:26,4 Anello Golgi-Taramelli-A54-Cassinino,6,Ingresso A54 → Fine A54,1843,84,88,81,0,09:47:46
+2026-12-03,gio,09:42:26,4 Anello Golgi-Taramelli-A54-Cassinino,7,Fine A54 → Cassinino SS35,1170,68,68,62,0,09:49:10
+2026-12-03,gio,09:42:26,4 Anello Golgi-Taramelli-A54-Cassinino,8,Cassinino SS35 → Dentro Cassinino [raccordo],164,64,64,57,0,09:50:18
+2026-12-03,gio,09:42:26,4 Anello Golgi-Taramelli-A54-Cassinino,9,Dentro Cassinino [raccordo] → Cassinino SS35,163,165,165,161,0,09:51:22
+2026-12-03,gio,09:42:26,4 Anello Golgi-Taramelli-A54-Cassinino,10,Cassinino SS35 → Prima incrocio A54,1170,65,65,63,0,09:54:07
+2026-12-03,gio,09:42:26,4 Anello Golgi-Taramelli-A54-Cassinino,11,Prima incrocio A54 → Via Ferrata (ritorno),1994,117,117,105,0,09:55:12
+2026-12-03,gio,09:42:26,4 Anello Golgi-Taramelli-A54-Cassinino,12,Via Ferrata (ritorno) → Taramelli (ritorno),385,55,55,41,0,09:57:09
+2026-12-03,gio,09:42:26,4 Anello Golgi-Taramelli-A54-Cassinino,13,Taramelli (ritorno) → Golgi biforcazione,550,77,77,53,0,09:58:04
+2026-12-03,gio,09:42:26,4 Anello Golgi-Taramelli-A54-Cassinino,14,Golgi biforcazione → Golgi spostato,319,56,56,35,0,09:59:21
+2026-12-03,gio,09:42:26,4 Anello Golgi-Taramelli-A54-Cassinino,15,Golgi spostato → Rondò Longobardi sud,339,44,44,31,0,10:00:17
+2026-12-03,gio,09:42:26,4 Anello Golgi-Taramelli-A54-Cassinino,16,Rondò Longobardi sud → Autostazione,546,77,78,48,0,10:01:01
+2026-12-03,gio,09:42:26,7 Milano nord (Casarile-Binasco-A7-Famagosta),1,SS35 prima di Casarile → Incrocio Casarile,598,32,32,28,0,09:42:27
+2026-12-03,gio,09:42:26,7 Milano nord (Casarile-Binasco-A7-Famagosta),2,Incrocio Casarile → Casarile intermedio,356,23,22,19,0,09:42:59
+2026-12-03,gio,09:42:26,7 Milano nord (Casarile-Binasco-A7-Famagosta),3,Casarile intermedio → Casarile nord,388,53,52,38,0,09:43:22
+2026-12-03,gio,09:42:26,7 Milano nord (Casarile-Binasco-A7-Famagosta),4,Casarile nord → SS35,375,30,29,23,0,09:44:15
+2026-12-03,gio,09:42:26,7 Milano nord (Casarile-Binasco-A7-Famagosta),5,SS35 → Uscita Casarile,265,21,21,15,0,09:44:45
+2026-12-03,gio,09:42:26,7 Milano nord (Casarile-Binasco-A7-Famagosta),6,Uscita Casarile → SS35 ulteriore,390,36,35,24,0,09:45:06
+2026-12-03,gio,09:42:26,7 Milano nord (Casarile-Binasco-A7-Famagosta),7,SS35 ulteriore → Binasco svolta autostazione,478,59,57,36,0,09:45:42
+2026-12-03,gio,09:42:26,7 Milano nord (Casarile-Binasco-A7-Famagosta),8,Binasco svolta autostazione → A7 fine accelerazione Binasco,1630,149,148,117,0,09:46:41
+2026-12-03,gio,09:42:26,7 Milano nord (Casarile-Binasco-A7-Famagosta),9,A7 fine accelerazione Binasco → A7 decelerazione Assago,8043,332,306,283,0,09:49:10
+2026-12-03,gio,09:42:26,7 Milano nord (Casarile-Binasco-A7-Famagosta),10,A7 decelerazione Assago → A7 decelerazione Famagosta,3071,106,106,103,0,09:54:42
+2026-12-03,gio,09:42:26,7 Milano nord (Casarile-Binasco-A7-Famagosta),11,A7 decelerazione Famagosta → Famagosta arrivo,794,64,63,55,0,09:56:28
