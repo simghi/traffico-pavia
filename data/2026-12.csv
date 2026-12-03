@@ -3672,3 +3672,31 @@ data,giorno,ora_misura,corridoio,n_pezzo,pezzo,metri,reale_s,storico_s,libero_s,
 2026-12-03,gio,16:22:23,9 Assago (uscita A7-Forum-ingresso A7),5,Forum lato opposto → Ponte,396,41,41,36,0,16:24:15
 2026-12-03,gio,16:22:23,9 Assago (uscita A7-Forum-ingresso A7),6,Ponte → Prima di entrare in A7,428,28,28,28,0,16:24:56
 2026-12-03,gio,16:22:23,9 Assago (uscita A7-Forum-ingresso A7),7,Prima di entrare in A7 → A7 fine accelerazione Assago,539,32,33,32,0,16:25:24
+2026-12-03,gio,16:32:29,5 SS35 nord (Autostazione-Brambilla-Certosa),1,Autostazione → Rondò Longobardi sud,700,120,122,70,0,16:32:29
+2026-12-03,gio,16:32:29,5 SS35 nord (Autostazione-Brambilla-Certosa),2,Rondò Longobardi sud → Viale Brambilla,862,95,95,70,0,16:34:29
+2026-12-03,gio,16:32:29,5 SS35 nord (Autostazione-Brambilla-Certosa),3,Viale Brambilla → A54,1240,124,110,78,19,16:36:04
+2026-12-03,gio,16:32:29,5 SS35 nord (Autostazione-Brambilla-Certosa),4,A54 → Fine A54,459,23,23,21,0,16:38:08
+2026-12-03,gio,16:32:29,5 SS35 nord (Autostazione-Brambilla-Certosa),5,Fine A54 → Cassinino (nord),1170,69,69,62,0,16:38:31
+2026-12-03,gio,16:32:29,5 SS35 nord (Autostazione-Brambilla-Certosa),6,Cassinino (nord) → Semaforo Borgarello,1662,263,140,95,157,16:39:40
+2026-12-03,gio,16:32:29,5 SS35 nord (Autostazione-Brambilla-Certosa),7,Semaforo Borgarello → Certosa nord,1474,167,168,99,0,16:44:03
+2026-12-03,gio,16:32:29,5 SS35 nord (Autostazione-Brambilla-Certosa),8,Certosa nord → Semaforo Certosa,81,22,22,18,0,16:46:50
+2026-12-03,gio,16:32:29,5 SS35 nord (Autostazione-Brambilla-Certosa),9,Semaforo Certosa → Fine Certosa,302,31,31,21,0,16:47:12
+2026-12-03,gio,16:32:29,6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),1,Dopo Torriano → Inizio Certosa,688,46,46,36,0,16:32:30
+2026-12-03,gio,16:32:29,6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),2,Inizio Certosa → Semaforo Certosa,301,76,77,41,0,16:33:16
+2026-12-03,gio,16:32:29,6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),3,Semaforo Certosa → Certosa sud,83,14,14,10,0,16:34:32
+2026-12-03,gio,16:32:29,6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),4,Certosa sud → Semaforo Borgarello,1455,134,135,90,0,16:34:46
+2026-12-03,gio,16:32:29,6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),5,Semaforo Borgarello → Cassinino (sud),1680,119,119,97,0,16:37:00
+2026-12-03,gio,16:32:29,6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),6,Cassinino (sud) → Prima incrocio A54,1170,68,67,63,0,16:38:59
+2026-12-03,gio,16:32:29,6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),7,Prima incrocio A54 → Viale Brambilla,1694,121,121,99,0,16:40:07
+2026-12-03,gio,16:32:29,6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),8,Viale Brambilla → Rondò Longobardi sud,890,98,98,68,0,16:42:08
+2026-12-03,gio,16:32:29,6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),9,Rondò Longobardi sud → Autostazione,546,85,86,48,0,16:43:46
+2026-12-03,gio,16:32:29,8 Milano sud (Famagosta-A7-Binasco-Casarile),1,Famagosta partenza → A7 fine accelerazione Famagosta,824,63,64,58,0,16:32:31
+2026-12-03,gio,16:32:29,8 Milano sud (Famagosta-A7-Binasco-Casarile),2,A7 fine accelerazione Famagosta → A7 fine accelerazione Assago,3228,112,114,111,0,16:33:34
+2026-12-03,gio,16:32:29,8 Milano sud (Famagosta-A7-Binasco-Casarile),3,A7 fine accelerazione Assago → A7 1 km prima di Binasco,7160,262,261,243,0,16:35:26
+2026-12-03,gio,16:32:29,8 Milano sud (Famagosta-A7-Binasco-Casarile),4,A7 1 km prima di Binasco → Binasco svolta autostazione,2574,452,273,174,246,16:39:48
+2026-12-03,gio,16:32:29,8 Milano sud (Famagosta-A7-Binasco-Casarile),5,Binasco svolta autostazione → SS35 ulteriore,477,63,60,37,0,16:47:20
+2026-12-03,gio,16:32:29,8 Milano sud (Famagosta-A7-Binasco-Casarile),6,SS35 ulteriore → Ingresso Casarile,394,30,30,25,0,16:48:23
+2026-12-03,gio,16:32:29,8 Milano sud (Famagosta-A7-Binasco-Casarile),7,Ingresso Casarile → SS35,265,17,17,15,0,16:48:53
+2026-12-03,gio,16:32:29,8 Milano sud (Famagosta-A7-Binasco-Casarile),8,SS35 → Casarile sud,428,42,41,28,0,16:49:10
+2026-12-03,gio,16:32:29,8 Milano sud (Famagosta-A7-Binasco-Casarile),9,Casarile sud → Incrocio Casarile,678,52,52,45,0,16:49:52
+2026-12-03,gio,16:32:29,8 Milano sud (Famagosta-A7-Binasco-Casarile),10,Incrocio Casarile → SS35 dopo Casarile,611,33,33,30,0,16:50:44
