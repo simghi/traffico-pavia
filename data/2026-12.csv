@@ -5074,3 +5074,12 @@ data,giorno,ora_misura,corridoio,n_pezzo,pezzo,metri,reale_s,storico_s,libero_s,
 2026-12-04,ven,09:32:24,7 Milano nord (Casarile-Binasco-A7-Famagosta),9,A7 fine accelerazione Binasco → A7 decelerazione Assago,8043,306,303,283,0,09:38:57
 2026-12-04,ven,09:32:24,7 Milano nord (Casarile-Binasco-A7-Famagosta),10,A7 decelerazione Assago → A7 decelerazione Famagosta,3071,105,105,103,0,09:44:03
 2026-12-04,ven,09:32:24,7 Milano nord (Casarile-Binasco-A7-Famagosta),11,A7 decelerazione Famagosta → Famagosta arrivo,794,57,57,55,0,09:45:48
+2026-12-04,ven,15:52:26,6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),1,Dopo Torriano → Inizio Certosa,688,41,41,36,0,15:52:27
+2026-12-04,ven,15:52:26,6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),2,Inizio Certosa → Semaforo Certosa,301,83,76,41,0,15:53:08
+2026-12-04,ven,15:52:26,6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),3,Semaforo Certosa → Certosa sud,83,14,13,10,0,15:54:31
+2026-12-04,ven,15:52:26,6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),4,Certosa sud → Semaforo Borgarello,1455,139,132,90,0,15:54:45
+2026-12-04,ven,15:52:26,6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),5,Semaforo Borgarello → Cassinino (sud),1680,120,117,97,0,15:57:04
+2026-12-04,ven,15:52:26,6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),6,Cassinino (sud) → Prima incrocio A54,1170,67,67,63,0,15:59:04
+2026-12-04,ven,15:52:26,6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),7,Prima incrocio A54 → Viale Brambilla,1694,119,117,99,0,16:00:11
+2026-12-04,ven,15:52:26,6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),8,Viale Brambilla → Rondò Longobardi sud,890,100,95,69,0,16:02:10
+2026-12-04,ven,15:52:26,6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),9,Rondò Longobardi sud → Autostazione,546,94,86,48,0,16:03:50
