@@ -8611,3 +8611,13 @@ data,giorno,ora_misura,corridoio,n_pezzo,pezzo,metri,reale_s,storico_s,libero_s,
 2026-12-08,mar,18:42:22,9 Assago (uscita A7-Forum-ingresso A7),5,Forum lato opposto → Ponte,396,44,53,35,0,18:44:20
 2026-12-08,mar,18:42:22,9 Assago (uscita A7-Forum-ingresso A7),6,Ponte → Prima di entrare in A7,428,27,28,28,0,18:45:04
 2026-12-08,mar,18:42:22,9 Assago (uscita A7-Forum-ingresso A7),7,Prima di entrare in A7 → A7 fine accelerazione Assago,539,35,41,32,0,18:45:31
+2026-12-08,mar,19:02:08,8 Milano sud (Famagosta-A7-Binasco-Casarile),1,Famagosta partenza → A7 fine accelerazione Famagosta,824,61,65,58,0,19:02:09
+2026-12-08,mar,19:02:08,8 Milano sud (Famagosta-A7-Binasco-Casarile),2,A7 fine accelerazione Famagosta → A7 fine accelerazione Assago,3228,111,116,111,0,19:03:10
+2026-12-08,mar,19:02:08,8 Milano sud (Famagosta-A7-Binasco-Casarile),3,A7 fine accelerazione Assago → A7 1 km prima di Binasco,7160,243,266,243,0,19:05:01
+2026-12-08,mar,19:02:08,8 Milano sud (Famagosta-A7-Binasco-Casarile),4,A7 1 km prima di Binasco → Binasco svolta autostazione,2574,212,256,173,0,19:09:04
+2026-12-08,mar,19:02:08,8 Milano sud (Famagosta-A7-Binasco-Casarile),5,Binasco svolta autostazione → SS35 ulteriore,477,45,55,37,0,19:12:36
+2026-12-08,mar,19:02:08,8 Milano sud (Famagosta-A7-Binasco-Casarile),6,SS35 ulteriore → Ingresso Casarile,394,28,30,25,0,19:13:21
+2026-12-08,mar,19:02:08,8 Milano sud (Famagosta-A7-Binasco-Casarile),7,Ingresso Casarile → SS35,265,16,16,15,0,19:13:49
+2026-12-08,mar,19:02:08,8 Milano sud (Famagosta-A7-Binasco-Casarile),8,SS35 → Casarile sud,428,32,34,28,0,19:14:05
+2026-12-08,mar,19:02:08,8 Milano sud (Famagosta-A7-Binasco-Casarile),9,Casarile sud → Incrocio Casarile,678,48,50,45,0,19:14:37
+2026-12-08,mar,19:02:08,8 Milano sud (Famagosta-A7-Binasco-Casarile),10,Incrocio Casarile → SS35 dopo Casarile,611,30,31,30,0,19:15:25
