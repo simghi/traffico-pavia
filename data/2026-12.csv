@@ -7694,3 +7694,10 @@ data,giorno,ora_misura,corridoio,n_pezzo,pezzo,metri,reale_s,storico_s,libero_s,
 2026-12-08,mar,08:17:10,7 Milano nord (Casarile-Binasco-A7-Famagosta),9,A7 fine accelerazione Binasco → A7 decelerazione Assago,8043,279,372,282,0,08:24:44
 2026-12-08,mar,08:17:10,7 Milano nord (Casarile-Binasco-A7-Famagosta),10,A7 decelerazione Assago → A7 decelerazione Famagosta,3071,108,111,103,0,08:29:23
 2026-12-08,mar,08:17:10,7 Milano nord (Casarile-Binasco-A7-Famagosta),11,A7 decelerazione Famagosta → Famagosta arrivo,794,79,135,55,0,08:31:11
+2026-12-08,mar,08:22:32,9 Assago (uscita A7-Forum-ingresso A7),1,A7 decelerazione Assago → Prima del vialone,313,24,28,21,0,08:22:32
+2026-12-08,mar,08:22:32,9 Assago (uscita A7-Forum-ingresso A7),2,Prima del vialone → Vialone dopo rotonda,296,25,25,24,0,08:22:56
+2026-12-08,mar,08:22:32,9 Assago (uscita A7-Forum-ingresso A7),3,Vialone dopo rotonda → Forum (strada),372,38,43,34,0,08:23:21
+2026-12-08,mar,08:22:32,9 Assago (uscita A7-Forum-ingresso A7),4,Forum (strada) → Forum lato opposto,228,27,30,23,0,08:23:59
+2026-12-08,mar,08:22:32,9 Assago (uscita A7-Forum-ingresso A7),5,Forum lato opposto → Ponte,396,39,45,35,0,08:24:26
+2026-12-08,mar,08:22:32,9 Assago (uscita A7-Forum-ingresso A7),6,Ponte → Prima di entrare in A7,428,27,28,28,0,08:25:05
+2026-12-08,mar,08:22:32,9 Assago (uscita A7-Forum-ingresso A7),7,Prima di entrare in A7 → A7 fine accelerazione Assago,539,33,34,32,0,08:25:32
