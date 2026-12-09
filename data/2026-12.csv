@@ -9267,3 +9267,26 @@ data,giorno,ora_misura,corridoio,n_pezzo,pezzo,metri,reale_s,storico_s,libero_s,
 2026-12-09,mer,08:32:30,7 Milano nord (Casarile-Binasco-A7-Famagosta),9,A7 fine accelerazione Binasco → A7 decelerazione Assago,8043,910,367,282,612,08:46:46
 2026-12-09,mer,08:32:30,7 Milano nord (Casarile-Binasco-A7-Famagosta),10,A7 decelerazione Assago → A7 decelerazione Famagosta,3071,112,109,103,0,09:01:56
 2026-12-09,mer,08:32:30,7 Milano nord (Casarile-Binasco-A7-Famagosta),11,A7 decelerazione Famagosta → Famagosta arrivo,794,93,103,55,0,09:03:48
+2026-12-09,mer,08:42:23,3 Anello Golgi-Taramelli-Abbiategrasso,1,Autostazione → Rondò Longobardi sud,700,114,118,70,0,08:42:24
+2026-12-09,mer,08:42:23,3 Anello Golgi-Taramelli-Abbiategrasso,2,Rondò Longobardi sud → Golgi,401,67,71,36,0,08:44:18
+2026-12-09,mer,08:42:23,3 Anello Golgi-Taramelli-Abbiategrasso,3,Golgi → Golgi biforcazione,211,32,34,18,0,08:45:25
+2026-12-09,mer,08:42:23,3 Anello Golgi-Taramelli-Abbiategrasso,4,Golgi biforcazione → Taramelli (andata),566,74,75,48,0,08:45:57
+2026-12-09,mer,08:42:23,3 Anello Golgi-Taramelli-Abbiategrasso,5,Taramelli (andata) → Via Ferrata (andata),371,58,61,35,0,08:47:11
+2026-12-09,mer,08:42:23,3 Anello Golgi-Taramelli-Abbiategrasso,6,Via Ferrata (andata) → A54 verso sud,239,28,29,21,0,08:48:09
+2026-12-09,mer,08:42:23,3 Anello Golgi-Taramelli-Abbiategrasso,7,A54 verso sud → Abbiategrasso,458,40,41,34,0,08:48:37
+2026-12-09,mer,08:42:23,3 Anello Golgi-Taramelli-Abbiategrasso,8,Abbiategrasso → Rotatoria [raccordo],357,39,41,28,0,08:49:17
+2026-12-09,mer,08:42:23,3 Anello Golgi-Taramelli-Abbiategrasso,9,Rotatoria [raccordo] → Abbiategrasso,359,39,40,29,0,08:49:56
+2026-12-09,mer,08:42:23,3 Anello Golgi-Taramelli-Abbiategrasso,10,Abbiategrasso → A54 verso nord,513,50,51,42,0,08:50:35
+2026-12-09,mer,08:42:23,3 Anello Golgi-Taramelli-Abbiategrasso,11,A54 verso nord → Uscita A54,236,32,34,19,0,08:51:25
+2026-12-09,mer,08:42:23,3 Anello Golgi-Taramelli-Abbiategrasso,12,Uscita A54 → Taramelli (ritorno),186,31,32,18,0,08:51:57
+2026-12-09,mer,08:42:23,3 Anello Golgi-Taramelli-Abbiategrasso,13,Taramelli (ritorno) → Golgi biforcazione,550,77,79,53,0,08:52:28
+2026-12-09,mer,08:42:23,3 Anello Golgi-Taramelli-Abbiategrasso,14,Golgi biforcazione → Golgi spostato,318,68,71,34,0,08:53:45
+2026-12-09,mer,08:42:23,3 Anello Golgi-Taramelli-Abbiategrasso,15,Golgi spostato → Rondò Longobardi sud,340,50,52,31,0,08:54:53
+2026-12-09,mer,08:42:23,3 Anello Golgi-Taramelli-Abbiategrasso,16,Rondò Longobardi sud → Autostazione,546,77,79,48,0,08:55:43
+2026-12-09,mer,08:42:23,9 Assago (uscita A7-Forum-ingresso A7),1,A7 decelerazione Assago → Prima del vialone,313,25,26,21,0,08:42:25
+2026-12-09,mer,08:42:23,9 Assago (uscita A7-Forum-ingresso A7),2,Prima del vialone → Vialone dopo rotonda,296,26,26,24,0,08:42:50
+2026-12-09,mer,08:42:23,9 Assago (uscita A7-Forum-ingresso A7),3,Vialone dopo rotonda → Forum (strada),372,42,42,34,0,08:43:16
+2026-12-09,mer,08:42:23,9 Assago (uscita A7-Forum-ingresso A7),4,Forum (strada) → Forum lato opposto,228,30,30,23,0,08:43:58
+2026-12-09,mer,08:42:23,9 Assago (uscita A7-Forum-ingresso A7),5,Forum lato opposto → Ponte,396,44,45,35,0,08:44:28
+2026-12-09,mer,08:42:23,9 Assago (uscita A7-Forum-ingresso A7),6,Ponte → Prima di entrare in A7,428,28,28,28,0,08:45:12
+2026-12-09,mer,08:42:23,9 Assago (uscita A7-Forum-ingresso A7),7,Prima di entrare in A7 → A7 fine accelerazione Assago,539,33,33,32,0,08:45:40
