@@ -8653,3 +8653,14 @@ data,giorno,ora_misura,corridoio,n_pezzo,pezzo,metri,reale_s,storico_s,libero_s,
 2026-12-09,mer,06:39:01,7 Milano nord (Casarile-Binasco-A7-Famagosta),9,A7 fine accelerazione Binasco → A7 decelerazione Assago,8043,279,305,282,0,06:45:29
 2026-12-09,mer,06:39:01,7 Milano nord (Casarile-Binasco-A7-Famagosta),10,A7 decelerazione Assago → A7 decelerazione Famagosta,3071,105,105,103,0,06:50:08
 2026-12-09,mer,06:39:01,7 Milano nord (Casarile-Binasco-A7-Famagosta),11,A7 decelerazione Famagosta → Famagosta arrivo,794,63,65,55,0,06:51:53
+2026-12-09,mer,06:52:25,7 Milano nord (Casarile-Binasco-A7-Famagosta),1,SS35 prima di Casarile → Incrocio Casarile,598,28,31,28,0,06:52:26
+2026-12-09,mer,06:52:25,7 Milano nord (Casarile-Binasco-A7-Famagosta),2,Incrocio Casarile → Casarile intermedio,356,23,24,19,0,06:52:54
+2026-12-09,mer,06:52:25,7 Milano nord (Casarile-Binasco-A7-Famagosta),3,Casarile intermedio → Casarile nord,388,57,57,38,0,06:53:17
+2026-12-09,mer,06:52:25,7 Milano nord (Casarile-Binasco-A7-Famagosta),4,Casarile nord → SS35,375,36,36,23,0,06:54:14
+2026-12-09,mer,06:52:25,7 Milano nord (Casarile-Binasco-A7-Famagosta),5,SS35 → Uscita Casarile,265,21,21,15,0,06:54:50
+2026-12-09,mer,06:52:25,7 Milano nord (Casarile-Binasco-A7-Famagosta),6,Uscita Casarile → SS35 ulteriore,390,47,47,24,0,06:55:11
+2026-12-09,mer,06:52:25,7 Milano nord (Casarile-Binasco-A7-Famagosta),7,SS35 ulteriore → Binasco svolta autostazione,478,69,69,36,0,06:55:58
+2026-12-09,mer,06:52:25,7 Milano nord (Casarile-Binasco-A7-Famagosta),8,Binasco svolta autostazione → A7 fine accelerazione Binasco,1630,154,163,117,0,06:57:07
+2026-12-09,mer,06:52:25,7 Milano nord (Casarile-Binasco-A7-Famagosta),9,A7 fine accelerazione Binasco → A7 decelerazione Assago,8043,306,316,282,0,06:59:41
+2026-12-09,mer,06:52:25,7 Milano nord (Casarile-Binasco-A7-Famagosta),10,A7 decelerazione Assago → A7 decelerazione Famagosta,3071,106,106,103,0,07:04:47
+2026-12-09,mer,06:52:25,7 Milano nord (Casarile-Binasco-A7-Famagosta),11,A7 decelerazione Famagosta → Famagosta arrivo,794,70,72,55,0,07:06:33
