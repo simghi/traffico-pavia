@@ -12521,3 +12521,36 @@ data,giorno,ora_misura,corridoio,n_pezzo,pezzo,metri,reale_s,storico_s,libero_s,
 2026-12-11,ven,17:42:25,8 Milano sud (Famagosta-A7-Binasco-Casarile),8,SS35 → Casarile sud,428,42,40,28,0,18:07:45
 2026-12-11,ven,17:42:25,8 Milano sud (Famagosta-A7-Binasco-Casarile),9,Casarile sud → Incrocio Casarile,678,52,51,45,0,18:08:27
 2026-12-11,ven,17:42:25,8 Milano sud (Famagosta-A7-Binasco-Casarile),10,Incrocio Casarile → SS35 dopo Casarile,611,33,32,30,0,18:09:19
+2026-12-11,ven,17:52:24,1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),1,Autostazione → Piazzale Stazione,156,35,33,18,0,17:52:25
+2026-12-11,ven,17:52:24,1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),2,Piazzale Stazione → Via Guidi,133,45,42,26,0,17:53:00
+2026-12-11,ven,17:52:24,1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),3,Via Guidi → Manzoni (andata),220,51,47,26,0,17:53:45
+2026-12-11,ven,17:52:24,1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),4,Manzoni (andata) → Retro stazione,404,54,51,41,0,17:54:36
+2026-12-11,ven,17:52:24,1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),5,Retro stazione → Flarer nord,732,144,134,86,0,17:55:30
+2026-12-11,ven,17:52:24,1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),6,Flarer nord → Abbiategrasso,854,86,81,71,0,17:57:54
+2026-12-11,ven,17:52:24,1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),7,Abbiategrasso → Via Tibaldi [raccordo],805,87,82,67,0,17:59:20
+2026-12-11,ven,17:52:24,1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),8,Via Tibaldi [raccordo] → Biforcazione A53,666,107,102,71,0,18:00:47
+2026-12-11,ven,17:52:24,1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),9,Biforcazione A53 → Via Riviera,1334,145,136,104,0,18:02:34
+2026-12-11,ven,17:52:24,1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),10,Via Riviera → Manzoni (ritorno),172,23,22,14,0,18:04:59
+2026-12-11,ven,17:52:24,1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),11,Manzoni (ritorno) → Via Guidi,226,66,61,35,0,18:05:22
+2026-12-11,ven,17:52:24,1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),12,Via Guidi → Piazzale Stazione,134,43,39,22,0,18:06:28
+2026-12-11,ven,17:52:24,1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),13,Piazzale Stazione → Autostazione,156,33,31,20,0,18:07:11
+2026-12-11,ven,17:52:24,2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),1,Autostazione → Piazzale Stazione,156,35,33,18,0,17:52:26
+2026-12-11,ven,17:52:24,2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),2,Piazzale Stazione → Via Guidi,133,45,42,26,0,17:53:01
+2026-12-11,ven,17:52:24,2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),3,Via Guidi → Manzoni (andata),220,51,47,26,0,17:53:46
+2026-12-11,ven,17:52:24,2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),4,Manzoni (andata) → Via Riviera,179,22,21,15,0,17:54:37
+2026-12-11,ven,17:52:24,2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),5,Via Riviera → Biforcazione A53,1335,140,131,102,0,17:54:59
+2026-12-11,ven,17:52:24,2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),6,Biforcazione A53 → Via Tibaldi [raccordo],644,62,59,54,0,17:57:19
+2026-12-11,ven,17:52:24,2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),7,Via Tibaldi [raccordo] → Abbiategrasso,759,83,80,71,0,17:58:21
+2026-12-11,ven,17:52:24,2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),8,Abbiategrasso → Flarer sud,910,127,120,81,0,17:59:44
+2026-12-11,ven,17:52:24,2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),9,Flarer sud → Retro stazione,646,93,87,64,0,18:01:51
+2026-12-11,ven,17:52:24,2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),10,Retro stazione → Manzoni (ritorno),405,83,78,56,0,18:03:24
+2026-12-11,ven,17:52:24,2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),11,Manzoni (ritorno) → Via Guidi,226,66,61,35,0,18:04:47
+2026-12-11,ven,17:52:24,2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),12,Via Guidi → Piazzale Stazione,134,43,39,22,0,18:05:53
+2026-12-11,ven,17:52:24,2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),13,Piazzale Stazione → Autostazione,156,33,31,20,0,18:06:36
+2026-12-11,ven,17:52:24,9 Assago (uscita A7-Forum-ingresso A7),1,A7 decelerazione Assago → Prima del vialone,313,22,22,21,0,17:52:26
+2026-12-11,ven,17:52:24,9 Assago (uscita A7-Forum-ingresso A7),2,Prima del vialone → Vialone dopo rotonda,296,29,29,24,0,17:52:48
+2026-12-11,ven,17:52:24,9 Assago (uscita A7-Forum-ingresso A7),3,Vialone dopo rotonda → Forum (strada),372,41,40,34,0,17:53:17
+2026-12-11,ven,17:52:24,9 Assago (uscita A7-Forum-ingresso A7),4,Forum (strada) → Forum lato opposto,228,34,32,23,0,17:53:58
+2026-12-11,ven,17:52:24,9 Assago (uscita A7-Forum-ingresso A7),5,Forum lato opposto → Ponte,396,51,49,35,0,17:54:32
+2026-12-11,ven,17:52:24,9 Assago (uscita A7-Forum-ingresso A7),6,Ponte → Prima di entrare in A7,428,28,28,28,0,17:55:23
+2026-12-11,ven,17:52:24,9 Assago (uscita A7-Forum-ingresso A7),7,Prima di entrare in A7 → A7 fine accelerazione Assago,539,33,33,32,0,17:55:51
