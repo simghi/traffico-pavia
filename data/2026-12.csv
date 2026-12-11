@@ -11493,3 +11493,14 @@ data,giorno,ora_misura,corridoio,n_pezzo,pezzo,metri,reale_s,storico_s,libero_s,
 2026-12-11,ven,06:22:24,7 Milano nord (Casarile-Binasco-A7-Famagosta),9,A7 fine accelerazione Binasco → A7 decelerazione Assago,8043,318,295,282,0,06:28:01
 2026-12-11,ven,06:22:24,7 Milano nord (Casarile-Binasco-A7-Famagosta),10,A7 decelerazione Assago → A7 decelerazione Famagosta,3071,104,104,103,0,06:33:19
 2026-12-11,ven,06:22:24,7 Milano nord (Casarile-Binasco-A7-Famagosta),11,A7 decelerazione Famagosta → Famagosta arrivo,794,53,56,55,0,06:35:03
+2026-12-11,ven,06:42:23,7 Milano nord (Casarile-Binasco-A7-Famagosta),1,SS35 prima di Casarile → Incrocio Casarile,598,29,30,28,0,06:42:24
+2026-12-11,ven,06:42:23,7 Milano nord (Casarile-Binasco-A7-Famagosta),2,Incrocio Casarile → Casarile intermedio,356,22,22,19,0,06:42:53
+2026-12-11,ven,06:42:23,7 Milano nord (Casarile-Binasco-A7-Famagosta),3,Casarile intermedio → Casarile nord,388,50,50,38,0,06:43:15
+2026-12-11,ven,06:42:23,7 Milano nord (Casarile-Binasco-A7-Famagosta),4,Casarile nord → SS35,375,24,26,23,0,06:44:05
+2026-12-11,ven,06:42:23,7 Milano nord (Casarile-Binasco-A7-Famagosta),5,SS35 → Uscita Casarile,265,18,18,15,0,06:44:29
+2026-12-11,ven,06:42:23,7 Milano nord (Casarile-Binasco-A7-Famagosta),6,Uscita Casarile → SS35 ulteriore,390,35,35,24,0,06:44:47
+2026-12-11,ven,06:42:23,7 Milano nord (Casarile-Binasco-A7-Famagosta),7,SS35 ulteriore → Binasco svolta autostazione,478,57,57,36,0,06:45:22
+2026-12-11,ven,06:42:23,7 Milano nord (Casarile-Binasco-A7-Famagosta),8,Binasco svolta autostazione → A7 fine accelerazione Binasco,1630,135,142,117,0,06:46:19
+2026-12-11,ven,06:42:23,7 Milano nord (Casarile-Binasco-A7-Famagosta),9,A7 fine accelerazione Binasco → A7 decelerazione Assago,8043,279,303,282,0,06:48:34
+2026-12-11,ven,06:42:23,7 Milano nord (Casarile-Binasco-A7-Famagosta),10,A7 decelerazione Assago → A7 decelerazione Famagosta,3071,104,104,103,0,06:53:13
+2026-12-11,ven,06:42:23,7 Milano nord (Casarile-Binasco-A7-Famagosta),11,A7 decelerazione Famagosta → Famagosta arrivo,794,53,56,55,0,06:54:57
