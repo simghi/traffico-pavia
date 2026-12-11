@@ -11756,3 +11756,74 @@ data,giorno,ora_misura,corridoio,n_pezzo,pezzo,metri,reale_s,storico_s,libero_s,
 2026-12-11,ven,07:36:11,3 Anello Golgi-Taramelli-Abbiategrasso,14,Golgi biforcazione → Golgi spostato,318,67,64,36,0,07:47:32
 2026-12-11,ven,07:36:11,3 Anello Golgi-Taramelli-Abbiategrasso,15,Golgi spostato → Rondò Longobardi sud,340,54,51,31,0,07:48:39
 2026-12-11,ven,07:36:11,3 Anello Golgi-Taramelli-Abbiategrasso,16,Rondò Longobardi sud → Autostazione,546,85,80,48,0,07:49:33
+2026-12-11,ven,07:42:26,1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),1,Autostazione → Piazzale Stazione,156,36,34,18,0,07:42:27
+2026-12-11,ven,07:42:26,1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),2,Piazzale Stazione → Via Guidi,133,45,43,26,0,07:43:03
+2026-12-11,ven,07:42:26,1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),3,Via Guidi → Manzoni (andata),220,44,42,26,0,07:43:48
+2026-12-11,ven,07:42:26,1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),4,Manzoni (andata) → Retro stazione,404,63,61,42,0,07:44:32
+2026-12-11,ven,07:42:26,1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),5,Retro stazione → Flarer nord,732,142,135,86,0,07:45:35
+2026-12-11,ven,07:42:26,1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),6,Flarer nord → Abbiategrasso,854,87,84,71,0,07:47:57
+2026-12-11,ven,07:42:26,1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),7,Abbiategrasso → Via Tibaldi [raccordo],805,82,79,68,0,07:49:24
+2026-12-11,ven,07:42:26,1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),8,Via Tibaldi [raccordo] → Biforcazione A53,666,232,102,71,160,07:50:46
+2026-12-11,ven,07:42:26,1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),9,Biforcazione A53 → Via Riviera,1334,170,159,104,0,07:54:38
+2026-12-11,ven,07:42:26,1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),10,Via Riviera → Manzoni (ritorno),172,34,32,14,0,07:57:28
+2026-12-11,ven,07:42:26,1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),11,Manzoni (ritorno) → Via Guidi,226,61,57,35,0,07:58:02
+2026-12-11,ven,07:42:26,1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),12,Via Guidi → Piazzale Stazione,134,44,40,22,0,07:59:03
+2026-12-11,ven,07:42:26,1 Giro A (Autostazione-Abbiategrasso-Biforcazione-Autostazione),13,Piazzale Stazione → Autostazione,156,40,36,20,0,07:59:47
+2026-12-11,ven,07:42:26,2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),1,Autostazione → Piazzale Stazione,156,36,34,18,0,07:42:28
+2026-12-11,ven,07:42:26,2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),2,Piazzale Stazione → Via Guidi,133,45,43,26,0,07:43:04
+2026-12-11,ven,07:42:26,2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),3,Via Guidi → Manzoni (andata),220,44,42,26,0,07:43:49
+2026-12-11,ven,07:42:26,2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),4,Manzoni (andata) → Via Riviera,179,20,19,15,0,07:44:33
+2026-12-11,ven,07:42:26,2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),5,Via Riviera → Biforcazione A53,1335,129,125,102,0,07:44:53
+2026-12-11,ven,07:42:26,2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),6,Biforcazione A53 → Via Tibaldi [raccordo],644,60,59,54,0,07:47:02
+2026-12-11,ven,07:42:26,2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),7,Via Tibaldi [raccordo] → Abbiategrasso,759,90,87,71,0,07:48:02
+2026-12-11,ven,07:42:26,2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),8,Abbiategrasso → Flarer sud,910,139,136,80,0,07:49:32
+2026-12-11,ven,07:42:26,2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),9,Flarer sud → Retro stazione,646,85,82,64,0,07:51:51
+2026-12-11,ven,07:42:26,2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),10,Retro stazione → Manzoni (ritorno),405,94,88,56,0,07:53:16
+2026-12-11,ven,07:42:26,2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),11,Manzoni (ritorno) → Via Guidi,226,61,56,35,0,07:54:50
+2026-12-11,ven,07:42:26,2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),12,Via Guidi → Piazzale Stazione,134,44,40,22,0,07:55:51
+2026-12-11,ven,07:42:26,2 Giro B (Autostazione-Biforcazione-Abbiategrasso-Autostazione),13,Piazzale Stazione → Autostazione,156,40,36,20,0,07:56:35
+2026-12-11,ven,07:42:26,4 Anello Golgi-Taramelli-A54-Cassinino,1,Autostazione → Rondò Longobardi sud,700,120,112,70,0,07:42:28
+2026-12-11,ven,07:42:26,4 Anello Golgi-Taramelli-A54-Cassinino,2,Rondò Longobardi sud → Golgi,401,65,59,36,4,07:44:28
+2026-12-11,ven,07:42:26,4 Anello Golgi-Taramelli-A54-Cassinino,3,Golgi → Golgi biforcazione,211,31,29,18,0,07:45:33
+2026-12-11,ven,07:42:26,4 Anello Golgi-Taramelli-A54-Cassinino,4,Golgi biforcazione → Taramelli (andata),566,72,68,48,0,07:46:04
+2026-12-11,ven,07:42:26,4 Anello Golgi-Taramelli-A54-Cassinino,5,Taramelli (andata) → Ingresso A54,253,46,44,32,0,07:47:16
+2026-12-11,ven,07:42:26,4 Anello Golgi-Taramelli-A54-Cassinino,6,Ingresso A54 → Fine A54,1843,98,86,81,0,07:48:02
+2026-12-11,ven,07:42:26,4 Anello Golgi-Taramelli-A54-Cassinino,7,Fine A54 → Cassinino SS35,1170,67,65,62,0,07:49:40
+2026-12-11,ven,07:42:26,4 Anello Golgi-Taramelli-A54-Cassinino,8,Cassinino SS35 → Dentro Cassinino [raccordo],164,66,65,58,0,07:50:47
+2026-12-11,ven,07:42:26,4 Anello Golgi-Taramelli-A54-Cassinino,9,Dentro Cassinino [raccordo] → Cassinino SS35,163,170,168,161,0,07:51:53
+2026-12-11,ven,07:42:26,4 Anello Golgi-Taramelli-A54-Cassinino,10,Cassinino SS35 → Prima incrocio A54,1170,72,70,63,0,07:54:43
+2026-12-11,ven,07:42:26,4 Anello Golgi-Taramelli-A54-Cassinino,11,Prima incrocio A54 → Via Ferrata (ritorno),1994,124,118,105,0,07:55:55
+2026-12-11,ven,07:42:26,4 Anello Golgi-Taramelli-A54-Cassinino,12,Via Ferrata (ritorno) → Taramelli (ritorno),385,73,70,41,0,07:57:59
+2026-12-11,ven,07:42:26,4 Anello Golgi-Taramelli-A54-Cassinino,13,Taramelli (ritorno) → Golgi biforcazione,550,77,73,53,0,07:59:12
+2026-12-11,ven,07:42:26,4 Anello Golgi-Taramelli-A54-Cassinino,14,Golgi biforcazione → Golgi spostato,319,70,67,35,0,08:00:29
+2026-12-11,ven,07:42:26,4 Anello Golgi-Taramelli-A54-Cassinino,15,Golgi spostato → Rondò Longobardi sud,339,57,53,31,0,08:01:39
+2026-12-11,ven,07:42:26,4 Anello Golgi-Taramelli-A54-Cassinino,16,Rondò Longobardi sud → Autostazione,546,88,83,48,0,08:02:36
+2026-12-11,ven,07:42:26,5 SS35 nord (Autostazione-Brambilla-Certosa),1,Autostazione → Rondò Longobardi sud,700,120,112,70,0,07:42:29
+2026-12-11,ven,07:42:26,5 SS35 nord (Autostazione-Brambilla-Certosa),2,Rondò Longobardi sud → Viale Brambilla,862,83,81,69,0,07:44:29
+2026-12-11,ven,07:42:26,5 SS35 nord (Autostazione-Brambilla-Certosa),3,Viale Brambilla → A54,1240,95,92,78,0,07:45:52
+2026-12-11,ven,07:42:26,5 SS35 nord (Autostazione-Brambilla-Certosa),4,A54 → Fine A54,459,22,22,21,0,07:47:27
+2026-12-11,ven,07:42:26,5 SS35 nord (Autostazione-Brambilla-Certosa),5,Fine A54 → Cassinino (nord),1170,67,65,62,0,07:47:49
+2026-12-11,ven,07:42:26,5 SS35 nord (Autostazione-Brambilla-Certosa),6,Cassinino (nord) → Semaforo Borgarello,1662,131,126,95,0,07:48:56
+2026-12-11,ven,07:42:26,5 SS35 nord (Autostazione-Brambilla-Certosa),7,Semaforo Borgarello → Certosa nord,1474,170,161,99,0,07:51:07
+2026-12-11,ven,07:42:26,5 SS35 nord (Autostazione-Brambilla-Certosa),8,Certosa nord → Semaforo Certosa,81,20,20,18,0,07:53:57
+2026-12-11,ven,07:42:26,5 SS35 nord (Autostazione-Brambilla-Certosa),9,Semaforo Certosa → Fine Certosa,302,31,30,21,0,07:54:17
+2026-12-11,ven,07:42:26,6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),1,Dopo Torriano → Inizio Certosa,688,41,40,36,0,07:42:30
+2026-12-11,ven,07:42:26,6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),2,Inizio Certosa → Semaforo Certosa,301,70,65,41,0,07:43:11
+2026-12-11,ven,07:42:26,6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),3,Semaforo Certosa → Certosa sud,83,15,15,10,0,07:44:21
+2026-12-11,ven,07:42:26,6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),4,Certosa sud → Semaforo Borgarello,1455,379,160,91,260,07:44:36
+2026-12-11,ven,07:42:26,6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),5,Semaforo Borgarello → Cassinino (sud),1680,189,130,97,72,07:50:55
+2026-12-11,ven,07:42:26,6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),6,Cassinino (sud) → Prima incrocio A54,1170,72,70,63,0,07:54:04
+2026-12-11,ven,07:42:26,6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),7,Prima incrocio A54 → Viale Brambilla,1694,129,122,99,0,07:55:16
+2026-12-11,ven,07:42:26,6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),8,Viale Brambilla → Rondò Longobardi sud,890,195,118,68,123,07:57:25
+2026-12-11,ven,07:42:26,6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),9,Rondò Longobardi sud → Autostazione,546,92,82,48,13,08:00:40
+2026-12-11,ven,07:42:26,7 Milano nord (Casarile-Binasco-A7-Famagosta),1,SS35 prima di Casarile → Incrocio Casarile,598,34,33,28,0,07:42:30
+2026-12-11,ven,07:42:26,7 Milano nord (Casarile-Binasco-A7-Famagosta),2,Incrocio Casarile → Casarile intermedio,356,26,24,19,0,07:43:04
+2026-12-11,ven,07:42:26,7 Milano nord (Casarile-Binasco-A7-Famagosta),3,Casarile intermedio → Casarile nord,388,59,54,38,0,07:43:30
+2026-12-11,ven,07:42:26,7 Milano nord (Casarile-Binasco-A7-Famagosta),4,Casarile nord → SS35,375,47,29,23,18,07:44:29
+2026-12-11,ven,07:42:26,7 Milano nord (Casarile-Binasco-A7-Famagosta),5,SS35 → Uscita Casarile,265,68,21,15,53,07:45:16
+2026-12-11,ven,07:42:26,7 Milano nord (Casarile-Binasco-A7-Famagosta),6,Uscita Casarile → SS35 ulteriore,390,100,48,24,77,07:46:24
+2026-12-11,ven,07:42:26,7 Milano nord (Casarile-Binasco-A7-Famagosta),7,SS35 ulteriore → Binasco svolta autostazione,478,124,83,36,87,07:48:04
+2026-12-11,ven,07:42:26,7 Milano nord (Casarile-Binasco-A7-Famagosta),8,Binasco svolta autostazione → A7 fine accelerazione Binasco,1630,261,176,117,107,07:50:08
+2026-12-11,ven,07:42:26,7 Milano nord (Casarile-Binasco-A7-Famagosta),9,A7 fine accelerazione Binasco → A7 decelerazione Assago,8043,325,304,282,0,07:54:29
+2026-12-11,ven,07:42:26,7 Milano nord (Casarile-Binasco-A7-Famagosta),10,A7 decelerazione Assago → A7 decelerazione Famagosta,3071,105,106,103,0,07:59:54
+2026-12-11,ven,07:42:26,7 Milano nord (Casarile-Binasco-A7-Famagosta),11,A7 decelerazione Famagosta → Famagosta arrivo,794,61,58,55,0,08:01:39
