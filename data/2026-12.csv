@@ -14957,3 +14957,12 @@ data,giorno,ora_misura,corridoio,n_pezzo,pezzo,metri,reale_s,storico_s,libero_s,
 2026-12-15,mar,16:52:23,8 Milano sud (Famagosta-A7-Binasco-Casarile),8,SS35 → Casarile sud,428,45,42,28,0,17:06:27
 2026-12-15,mar,16:52:23,8 Milano sud (Famagosta-A7-Binasco-Casarile),9,Casarile sud → Incrocio Casarile,678,52,52,45,0,17:07:12
 2026-12-15,mar,16:52:23,8 Milano sud (Famagosta-A7-Binasco-Casarile),10,Incrocio Casarile → SS35 dopo Casarile,611,33,33,30,0,17:08:04
+2026-12-15,mar,17:02:25,6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),1,Dopo Torriano → Inizio Certosa,688,71,69,36,0,17:02:26
+2026-12-15,mar,17:02:25,6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),2,Inizio Certosa → Semaforo Certosa,301,88,85,41,0,17:03:37
+2026-12-15,mar,17:02:25,6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),3,Semaforo Certosa → Certosa sud,83,14,14,10,0,17:05:05
+2026-12-15,mar,17:02:25,6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),4,Certosa sud → Semaforo Borgarello,1455,137,136,91,0,17:05:19
+2026-12-15,mar,17:02:25,6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),5,Semaforo Borgarello → Cassinino (sud),1680,120,121,97,0,17:07:36
+2026-12-15,mar,17:02:25,6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),6,Cassinino (sud) → Prima incrocio A54,1170,67,68,63,0,17:09:36
+2026-12-15,mar,17:02:25,6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),7,Prima incrocio A54 → Viale Brambilla,1694,122,122,99,0,17:10:43
+2026-12-15,mar,17:02:25,6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),8,Viale Brambilla → Rondò Longobardi sud,890,98,98,68,0,17:12:45
+2026-12-15,mar,17:02:25,6 SS35 sud (Torriano-Certosa-Brambilla-Autostazione),9,Rondò Longobardi sud → Autostazione,546,89,87,48,0,17:14:23
