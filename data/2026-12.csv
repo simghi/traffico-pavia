@@ -16250,3 +16250,30 @@ data,giorno,ora_misura,corridoio,n_pezzo,pezzo,metri,reale_s,storico_s,libero_s,
 2026-12-16,mer,09:12:29,7 Milano nord (Casarile-Binasco-A7-Famagosta),9,A7 fine accelerazione Binasco → A7 decelerazione Assago,8043,448,332,282,144,09:20:25
 2026-12-16,mer,09:12:29,7 Milano nord (Casarile-Binasco-A7-Famagosta),10,A7 decelerazione Assago → A7 decelerazione Famagosta,3071,433,107,103,328,09:27:53
 2026-12-16,mer,09:12:29,7 Milano nord (Casarile-Binasco-A7-Famagosta),11,A7 decelerazione Famagosta → Famagosta arrivo,794,859,78,55,800,09:35:06
+2026-12-16,mer,09:32:23,4 Anello Golgi-Taramelli-A54-Cassinino,1,Autostazione → Rondò Longobardi sud,700,113,115,70,0,09:32:23
+2026-12-16,mer,09:32:23,4 Anello Golgi-Taramelli-A54-Cassinino,2,Rondò Longobardi sud → Golgi,401,56,57,36,0,09:34:16
+2026-12-16,mer,09:32:23,4 Anello Golgi-Taramelli-A54-Cassinino,3,Golgi → Golgi biforcazione,211,33,34,18,0,09:35:12
+2026-12-16,mer,09:32:23,4 Anello Golgi-Taramelli-A54-Cassinino,4,Golgi biforcazione → Taramelli (andata),566,73,73,48,1,09:35:45
+2026-12-16,mer,09:32:23,4 Anello Golgi-Taramelli-A54-Cassinino,5,Taramelli (andata) → Ingresso A54,253,92,45,32,59,09:36:58
+2026-12-16,mer,09:32:23,4 Anello Golgi-Taramelli-A54-Cassinino,6,Ingresso A54 → Fine A54,1843,84,87,81,0,09:38:30
+2026-12-16,mer,09:32:23,4 Anello Golgi-Taramelli-A54-Cassinino,7,Fine A54 → Cassinino SS35,1170,65,67,62,0,09:39:54
+2026-12-16,mer,09:32:23,4 Anello Golgi-Taramelli-A54-Cassinino,8,Cassinino SS35 → Dentro Cassinino [raccordo],164,63,64,58,0,09:40:59
+2026-12-16,mer,09:32:23,4 Anello Golgi-Taramelli-A54-Cassinino,9,Dentro Cassinino [raccordo] → Cassinino SS35,163,165,166,161,0,09:42:02
+2026-12-16,mer,09:32:23,4 Anello Golgi-Taramelli-A54-Cassinino,10,Cassinino SS35 → Prima incrocio A54,1170,64,66,63,0,09:44:47
+2026-12-16,mer,09:32:23,4 Anello Golgi-Taramelli-A54-Cassinino,11,Prima incrocio A54 → Via Ferrata (ritorno),1994,122,117,105,6,09:45:51
+2026-12-16,mer,09:32:23,4 Anello Golgi-Taramelli-A54-Cassinino,12,Via Ferrata (ritorno) → Taramelli (ritorno),385,57,58,41,0,09:47:53
+2026-12-16,mer,09:32:23,4 Anello Golgi-Taramelli-A54-Cassinino,13,Taramelli (ritorno) → Golgi biforcazione,550,76,78,53,0,09:48:50
+2026-12-16,mer,09:32:23,4 Anello Golgi-Taramelli-A54-Cassinino,14,Golgi biforcazione → Golgi spostato,319,56,58,35,0,09:50:06
+2026-12-16,mer,09:32:23,4 Anello Golgi-Taramelli-A54-Cassinino,15,Golgi spostato → Rondò Longobardi sud,339,44,45,31,0,09:51:02
+2026-12-16,mer,09:32:23,4 Anello Golgi-Taramelli-A54-Cassinino,16,Rondò Longobardi sud → Autostazione,546,76,77,48,0,09:51:46
+2026-12-16,mer,09:32:23,7 Milano nord (Casarile-Binasco-A7-Famagosta),1,SS35 prima di Casarile → Incrocio Casarile,598,32,32,28,0,09:32:24
+2026-12-16,mer,09:32:23,7 Milano nord (Casarile-Binasco-A7-Famagosta),2,Incrocio Casarile → Casarile intermedio,356,23,22,19,0,09:32:56
+2026-12-16,mer,09:32:23,7 Milano nord (Casarile-Binasco-A7-Famagosta),3,Casarile intermedio → Casarile nord,388,52,50,38,0,09:33:19
+2026-12-16,mer,09:32:23,7 Milano nord (Casarile-Binasco-A7-Famagosta),4,Casarile nord → SS35,375,34,32,23,0,09:34:11
+2026-12-16,mer,09:32:23,7 Milano nord (Casarile-Binasco-A7-Famagosta),5,SS35 → Uscita Casarile,265,24,23,15,0,09:34:45
+2026-12-16,mer,09:32:23,7 Milano nord (Casarile-Binasco-A7-Famagosta),6,Uscita Casarile → SS35 ulteriore,390,43,41,24,0,09:35:09
+2026-12-16,mer,09:32:23,7 Milano nord (Casarile-Binasco-A7-Famagosta),7,SS35 ulteriore → Binasco svolta autostazione,478,73,70,36,0,09:35:52
+2026-12-16,mer,09:32:23,7 Milano nord (Casarile-Binasco-A7-Famagosta),8,Binasco svolta autostazione → A7 fine accelerazione Binasco,1630,154,152,117,0,09:37:05
+2026-12-16,mer,09:32:23,7 Milano nord (Casarile-Binasco-A7-Famagosta),9,A7 fine accelerazione Binasco → A7 decelerazione Assago,8043,278,320,282,0,09:39:39
+2026-12-16,mer,09:32:23,7 Milano nord (Casarile-Binasco-A7-Famagosta),10,A7 decelerazione Assago → A7 decelerazione Famagosta,3071,348,106,103,243,09:44:17
+2026-12-16,mer,09:32:23,7 Milano nord (Casarile-Binasco-A7-Famagosta),11,A7 decelerazione Famagosta → Famagosta arrivo,794,224,69,55,156,09:50:05
