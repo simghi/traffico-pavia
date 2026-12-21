@@ -6,6 +6,7 @@ Ogni esecuzione misura i corridoi che sono nella loro finestra e aggiunge
 una riga per pezzo a data/AAAA-MM.csv.
 TUTTI=1 misura tutti i corridoi a prescindere dall'ora (per le prove).
 PROVA=1 non chiama TomTom: mostra solo cosa misurerebbe (con ORA_PROVA si simula un orario).
+pause.csv     -> (facoltativo) periodi senza misure, date comprese (es. feste). TUTTI=1 misura comunque.
 appoggi.csv   -> (facoltativo) punti di appoggio dentro alcuni pezzi: TomTom resta su quella strada
                  invece di deviare quando c'è coda. Stesso numero di richieste; se TomTom rifiuta, si misura come prima.
 """
@@ -37,6 +38,13 @@ oggi = GIORNI[adesso.weekday()]
 ora = adesso.hour * 60 + adesso.minute
 tutti = os.environ.get("TUTTI") == "1"
 prova = os.environ.get("PROVA") == "1"
+
+# periodi di pausa (pause.csv): in quei giorni non si misura niente
+if os.path.exists("pause.csv") and not tutti:
+    for r in leggi_csv("pause.csv"):
+        if r["dal"].strip() <= f"{adesso:%Y-%m-%d}" <= r["al"].strip():
+            print(f"{adesso:%Y-%m-%d %H:%M} - pausa ({r.get('motivo', '').strip() or 'senza motivo'}): nessuna misura")
+            sys.exit(0)
 
 corr = OrderedDict()
 for r in leggi_csv("corridoi.csv"):
